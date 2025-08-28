@@ -1,0 +1,19 @@
+# main
+.vscode/
+
+
+# backend
+/backend/.env
+/backedn/venv/
+/backend/*.pyc
+/backend/__pycache__/
+/backend/emails.txt
+
+
+# frontend
+/frontend/node_modules
+/frontend/coverage
+/frontend/build
+/frontend/dist
+/frontend/public/build
+/frontend/public/dist
